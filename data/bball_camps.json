@@ -2,12 +2,6 @@
   "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-BASKETBALL/12166",
   "camps": [
     {
-      "title": "THE PLEX GIVES BACK - FREE BASKETBALL CLINIC",
-      "dates": "Nov 28 - Nov 28",
-      "registration_starts": "Nov 03",
-      "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-BASKETBALL/12166"
-    },
-    {
       "title": "CHRISTMAS CAMP 2026",
       "dates": "Dec 21 - Dec 23",
       "registration_starts": "May 05",
@@ -36,7 +30,13 @@
       "dates": "Jan 24 - Mar 07",
       "registration_starts": "Oct 22",
       "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-BASKETBALL/12166"
+    },
+    {
+      "title": "THE PLEX GIVES BACK - FREE BASKETBALL CLINIC",
+      "dates": "Nov 28 - Nov 28",
+      "registration_starts": "Nov 03",
+      "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-BASKETBALL/12166"
     }
   ],
-  "generated_at": "2026-11-25T05:52:23.537461+00:00"
+  "generated_at": "2026-11-28T16:30:16.493816+00:00"
 }

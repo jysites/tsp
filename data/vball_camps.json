@@ -8,18 +8,6 @@
       "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-VOLLEYBALL/13552"
     },
     {
-      "title": "MIDDLE SCHOOL THANKSGIVING CAMP",
-      "dates": "Nov 27 - Nov 27",
-      "registration_starts": "Oct 17",
-      "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-VOLLEYBALL/13552"
-    },
-    {
-      "title": "ELITE COMPETE: HIGH SCHOOL THANKSGIVING CAMP",
-      "dates": "Nov 27 - Nov 27",
-      "registration_starts": "Oct 17",
-      "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-VOLLEYBALL/13552"
-    },
-    {
       "title": "ADVANCED DEFENSE + FIRST CONTACT CLINIC: THANKSGIVING CLINIC",
       "dates": "Nov 25 - Nov 25",
       "registration_starts": "Oct 17",
@@ -42,7 +30,19 @@
       "dates": "Nov 25 - Nov 25",
       "registration_starts": "Oct 17",
       "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-VOLLEYBALL/13552"
+    },
+    {
+      "title": "MIDDLE SCHOOL THANKSGIVING CAMP",
+      "dates": "Nov 27 - Nov 27",
+      "registration_starts": "Oct 17",
+      "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-VOLLEYBALL/13552"
+    },
+    {
+      "title": "ELITE COMPETE: HIGH SCHOOL THANKSGIVING CAMP",
+      "dates": "Nov 27 - Nov 27",
+      "registration_starts": "Oct 17",
+      "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-VOLLEYBALL/13552"
     }
   ],
-  "generated_at": "2026-11-27T17:44:57.191957+00:00"
+  "generated_at": "2026-11-28T16:30:46.131919+00:00"
 }
