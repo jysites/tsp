@@ -341,12 +341,6 @@
           "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/training%3A-intermediate-5th-8th/104916"
         },
         {
-          "title": "WEST TRAINING",
-          "date": "Dec 31",
-          "time": "4:00PM - 5:00PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/training%3A-intermediate-5th-8th/104916"
-        },
-        {
           "title": "EDDIE GROUP TRAINING: 4TH/5TH",
           "date": "Jan 07",
           "time": "5:00PM - 6:00PM",
@@ -775,5 +769,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-03T17:47:31.714833+00:00"
+  "generated_at": "2026-12-03T20:51:11.125548+00:00"
 }
