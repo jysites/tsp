@@ -234,12 +234,6 @@
       "events": [
         {
           "title": "WEST TRAINING",
-          "date": "Dec 03",
-          "time": "6:00PM - 7:00PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/training%3A-intermediate-5th-8th/104916"
-        },
-        {
-          "title": "WEST TRAINING",
           "date": "Dec 06",
           "time": "5:00PM - 6:00PM",
           "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/training%3A-intermediate-5th-8th/104916"
@@ -436,12 +430,6 @@
       "label": "Training: Advanced 9th-12th",
       "url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/training%3A-advanced-9th-12th/104908",
       "events": [
-        {
-          "title": "WEST TRAINING",
-          "date": "Dec 03",
-          "time": "6:00PM - 7:00PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/training%3A-advanced-9th-12th/104908"
-        },
         {
           "title": "WEST TRAINING",
           "date": "Dec 06",
@@ -732,6 +720,12 @@
         },
         {
           "title": "EDDIE INDIVIDUAL LESSON",
+          "date": "Jan 11",
+          "time": "3:30PM - 4:30PM",
+          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/Individual%20Training%3A%20All%20Ages/130006"
+        },
+        {
+          "title": "EDDIE INDIVIDUAL LESSON",
           "date": "Feb 06",
           "time": "1:00PM - 2:00PM",
           "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/Individual%20Training%3A%20All%20Ages/130006"
@@ -769,5 +763,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-03T20:51:11.125548+00:00"
+  "generated_at": "2026-12-04T11:47:54.998822+00:00"
 }
