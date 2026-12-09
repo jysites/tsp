@@ -95,12 +95,6 @@
       "url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/training%3A-advanced-14u%2B/105883",
       "events": [
         {
-          "title": "DECEMBER 8 SERVE/PASS: MADISON",
-          "date": "Dec 08",
-          "time": "5:15PM - 6:15PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/training%3A-advanced-14u%2B/105883"
-        },
-        {
           "title": "DECEMBER 9 SETTER/HITTER: MADISON",
           "date": "Dec 09",
           "time": "6:00PM - 7:00PM",
@@ -160,18 +154,6 @@
       "label": "Individual Training 10+",
       "url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/Individual%20Training%3A%2010%2B/112651",
       "events": [
-        {
-          "title": "PRIVATE LESSON: AMY, DEC 8",
-          "date": "Dec 08",
-          "time": "6:00PM - 7:00PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/Individual%20Training%3A%2010%2B/112651"
-        },
-        {
-          "title": "PRIVATE LESSON: MADISON, DEC 8",
-          "date": "Dec 08",
-          "time": "6:15PM - 7:00PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/Individual%20Training%3A%2010%2B/112651"
-        },
         {
           "title": "PRIVATE LESSON: CODY, DEC 10",
           "date": "Dec 10",
@@ -247,5 +229,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-08T08:47:39.910886+00:00"
+  "generated_at": "2026-12-09T01:30:11.884483+00:00"
 }
