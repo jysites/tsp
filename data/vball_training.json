@@ -5,12 +5,6 @@
       "url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/training%3A-intermediate-12%2Funder/105882",
       "events": [
         {
-          "title": "DEC 10 SERVE/PASS: MADISON",
-          "date": "Dec 10",
-          "time": "5:15PM - 6:15PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/training%3A-intermediate-12%2Funder/105882"
-        },
-        {
           "title": "DEC 14 SERVE/PASS: ADDISON",
           "date": "Dec 14",
           "time": "4:00PM - 5:00PM",
@@ -137,21 +131,15 @@
       "url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/Individual%20Training%3A%2010%2B/112651",
       "events": [
         {
-          "title": "PRIVATE LESSON: CODY, DEC 10",
-          "date": "Dec 10",
-          "time": "6:00PM - 7:00PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/Individual%20Training%3A%2010%2B/112651"
-        },
-        {
-          "title": "PRIVATE LESSON: MADISON, DEC 10",
-          "date": "Dec 10",
-          "time": "6:15PM - 7:00PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/Individual%20Training%3A%2010%2B/112651"
-        },
-        {
           "title": "PRIVATE LESSON: AMY, DEC 15",
           "date": "Dec 15",
           "time": "6:00PM - 7:00PM",
+          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/Individual%20Training%3A%2010%2B/112651"
+        },
+        {
+          "title": "PRIVATE LESSON: MADISON, DEC 15",
+          "date": "Dec 15",
+          "time": "6:15PM - 7:00PM",
           "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/Individual%20Training%3A%2010%2B/112651"
         },
         {
@@ -211,5 +199,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-10T11:44:58.839205+00:00"
+  "generated_at": "2026-12-11T07:50:35.276956+00:00"
 }
