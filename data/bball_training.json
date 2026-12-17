@@ -391,12 +391,6 @@
         {
           "title": "WEST TRAINING",
           "date": "Dec 17",
-          "time": "10:00AM - 11:00AM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/training%3A-advanced-9th-12th/104908"
-        },
-        {
-          "title": "WEST TRAINING",
-          "date": "Dec 17",
           "time": "6:00PM - 7:00PM",
           "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/training%3A-advanced-9th-12th/104908"
         },
@@ -697,5 +691,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-17T14:42:41.202768+00:00"
+  "generated_at": "2026-12-17T20:05:28.549565+00:00"
 }
