@@ -5,12 +5,6 @@
       "url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/training%3A-intermediate-12%2Funder/105882",
       "events": [
         {
-          "title": "DEC 16 SERVE/PASS: LEXIE",
-          "date": "Dec 16",
-          "time": "4:15PM - 5:15PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/training%3A-intermediate-12%2Funder/105882"
-        },
-        {
           "title": "DEC 17 SERVE/PASS: MADISON",
           "date": "Dec 17",
           "time": "5:15PM - 6:15PM",
@@ -64,12 +58,6 @@
       "label": "Training: Advanced 13U+",
       "url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/training%3A-advanced-14u%2B/105883",
       "events": [
-        {
-          "title": "DECEMBER 16 DEFENSE/FIRST CONTACT: MADISON",
-          "date": "Dec 16",
-          "time": "6:00PM - 7:00PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/training%3A-advanced-14u%2B/105883"
-        },
         {
           "title": "DECEMBER 20 SETTER/HITTER: AJ",
           "date": "Dec 20",
@@ -187,5 +175,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-16T21:38:28.775310+00:00"
+  "generated_at": "2026-12-17T03:41:10.893445+00:00"
 }
