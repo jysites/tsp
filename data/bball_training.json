@@ -563,18 +563,6 @@
       "url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110",
       "events": [
         {
-          "title": "DECEMBER GROUP TRAINING: 1ST-2ND GRADES",
-          "date": "Dec 07 - Dec 16",
-          "time": "",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110"
-        },
-        {
-          "title": "DECEMBER GROUP TRAINING: 3RD-4TH GRADES",
-          "date": "Dec 07 - Dec 16",
-          "time": "",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110"
-        },
-        {
           "title": "WEST TRAINING: BEGINNER 2ND-4TH",
           "date": "Feb 09 - Mar 04",
           "time": "",
@@ -607,6 +595,18 @@
         {
           "title": "NOVEMBER GROUP TRAINING: 3RD-4TH GRADES",
           "date": "Nov 03 - Nov 17",
+          "time": "",
+          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110"
+        },
+        {
+          "title": "DECEMBER GROUP TRAINING: 1ST-2ND GRADES",
+          "date": "Dec 07 - Dec 16",
+          "time": "",
+          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110"
+        },
+        {
+          "title": "DECEMBER GROUP TRAINING: 3RD-4TH GRADES",
+          "date": "Dec 07 - Dec 16",
           "time": "",
           "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110"
         }
@@ -697,5 +697,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-17T03:41:12.842018+00:00"
+  "generated_at": "2026-12-17T14:42:41.202768+00:00"
 }
