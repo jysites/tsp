@@ -582,12 +582,6 @@
       "events": [
         {
           "title": "INDIVIDUAL TRAINING (COACH EDDIE)",
-          "date": "Dec 18",
-          "time": "4:00PM - 5:00PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/Individual%20Training%3A%20All%20Ages/130006"
-        },
-        {
-          "title": "INDIVIDUAL TRAINING (COACH EDDIE)",
           "date": "Dec 23",
           "time": "3:15PM - 4:15PM",
           "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-BASKETBALL/13110/season/Individual%20Training%3A%20All%20Ages/130006"
@@ -661,5 +655,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T20:11:37.923352+00:00"
+  "generated_at": "2026-12-19T02:51:17.784019+00:00"
 }
