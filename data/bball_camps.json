@@ -2,12 +2,6 @@
   "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-BASKETBALL/12166",
   "camps": [
     {
-      "title": "GIRL'S CHRISTMAS CAMP 2026",
-      "dates": "Dec 26 - Dec 27",
-      "registration_starts": "May 05",
-      "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-BASKETBALL/12166"
-    },
-    {
       "title": "NEW YEAR'S CAMP 2026",
       "dates": "Dec 28 - Dec 30",
       "registration_starts": "May 05",
@@ -26,17 +20,11 @@
       "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-BASKETBALL/12166"
     },
     {
-      "title": "CHRISTMAS CAMP 2026",
-      "dates": "Dec 21 - Dec 23",
-      "registration_starts": "May 05",
-      "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-BASKETBALL/12166"
-    },
-    {
       "title": "THE PLEX GIVES BACK - FREE BASKETBALL CLINIC",
       "dates": "Nov 28 - Nov 28",
       "registration_starts": "Nov 03",
       "signup_url": "https://bondsports.co/activity/programs/CO_ED-youth-BASKETBALL/12166"
     }
   ],
-  "generated_at": "2026-12-21T17:22:49.122911+00:00"
+  "generated_at": "2026-12-23T20:59:23.037659+00:00"
 }
