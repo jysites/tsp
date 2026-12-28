@@ -47,12 +47,6 @@
       "url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/training%3A-advanced-14u%2B/105883",
       "events": [
         {
-          "title": "DECEMBER 28 ATTACKING: MATTHEW",
-          "date": "Dec 28",
-          "time": "5:00PM - 6:00PM",
-          "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/training%3A-advanced-14u%2B/105883"
-        },
-        {
           "title": "DECEMBER 29 SERVE/PASS: AMY",
           "date": "Dec 29",
           "time": "5:00PM - 6:00PM",
@@ -89,8 +83,8 @@
           "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/Individual%20Training%3A%2010%2B/112651"
         },
         {
-          "title": "PRIVATE LESSON: MATTHEW, DEC 29 (AGES 14+)",
-          "date": "Dec 29",
+          "title": "PRIVATE LESSON: MATTHEW, DEC 28 (AGES 14+)",
+          "date": "Dec 28",
           "time": "5:00PM - 6:00PM",
           "signup_url": "https://bondsports.co/activity/programs/CO_ED-adult-VOLLEYBALL/13547/season/Individual%20Training%3A%2010%2B/112651"
         },
@@ -133,5 +127,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-28T03:36:26.739544+00:00"
+  "generated_at": "2026-12-28T18:15:52.839110+00:00"
 }
